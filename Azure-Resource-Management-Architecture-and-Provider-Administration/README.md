@@ -252,6 +252,19 @@ The portal, CLI, and PowerShell examples are alternative inspection methods. Onl
 
 ## 12. Evidence gallery
 
+The practical evidence PDF has been uploaded to this topic's evidence directory.
+
+[**View / open Azure Resource Management Portal Evidence (PDF)**](evidence/AZ104_Azure_Resource_Management_Day1_Evidence.pdf)
+
+The PDF contains:
+- Redacted Azure subscription overview.
+- Resource Providers blade.
+- Microsoft.Compute provider details.
+- Microsoft.Storage provider details.
+
+The learner confirmed that Microsoft.Compute and Microsoft.Storage both showed **Registered** in the provider status list. The provider detail-pane screenshots show provider metadata and API versions; they do not independently display the registration-status column.
+
+
 Add only redacted screenshots that do not expose subscription IDs, tenant IDs, account email addresses, public IP addresses, or other sensitive details.
 
 Suggested evidence filenames:
